@@ -1,0 +1,7 @@
+# Coding Standards
+- SQL: Use parameterized queries. Raw formatting/f-strings are prohibited.
+- Crypto: Use strong password hashing (bcrypt/argon2). MD5 is prohibited.
+- Session: Use cryptographically secure tokens. Base64 is prohibited.
+- Database: Use connection pooling.Stand-alone connections per request are prohibited.
+- Sorting: Use Python's built-in sorted(). Bubble sort is prohibited.
+- Clean Code: Avoid magic numbers, dead code, and global state.

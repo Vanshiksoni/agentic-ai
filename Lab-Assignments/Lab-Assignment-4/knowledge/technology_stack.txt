@@ -1,0 +1,2 @@
+# Technology Stack
+- Python 3.13, Flask, SQLite, Pytest, python-dotenv.

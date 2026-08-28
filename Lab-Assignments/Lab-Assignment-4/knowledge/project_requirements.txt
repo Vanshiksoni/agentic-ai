@@ -1,0 +1,4 @@
+# Project Requirements
+- REST Endpoints: /login (credentials auth), /users/create (registration), /items (fetch and sorted output).
+- Persistence: SQLite database.
+- Security: Secure credentials and tokens.
