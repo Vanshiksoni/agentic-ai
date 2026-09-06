@@ -1,0 +1,23 @@
+[
+  {
+    "customer_id": "CUST001",
+    "name": "Rahul Sharma",
+    "email": "rahul@example.com",
+    "account_status": "active",
+    "plan": "Premium"
+  },
+  {
+    "customer_id": "CUST002",
+    "name": "Priya Singh",
+    "email": "priya@example.com",
+    "account_status": "active",
+    "plan": "Basic"
+  },
+  {
+    "customer_id": "CUST003",
+    "name": "Amit Patel",
+    "email": "amit@example.com",
+    "account_status": "suspended",
+    "plan": "Premium"
+  }
+]
